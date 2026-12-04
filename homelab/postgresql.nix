@@ -71,7 +71,8 @@ in {
         domain = cfg.settings.domains.wildcardInternal;
         #check https://go-acme.github.io/lego/dns/
         dnsProvider = cfg.settings.acme.dnsProvider;
-        dnsPropagationCheck = true;
+        dnsAuthoritativePropagationCheck = true;
+        dnsRecursivePropagationCheck = true;
         environmentFile = cfg.settings.acme.environmentFile;
         group = "postgres";
         postRun = ''
