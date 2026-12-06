@@ -37,10 +37,19 @@ in {
             };
         };
 
-        compactor = {
+        backend_worker = {
           compaction = {
             block_retention = "744h";
           };
+        };
+
+        backend_scheduler = {
+          local_work_path = "/var/lib/tempo";
+        };
+
+        live_store = {
+          shutdown_marker_dir = "/var/lib/tempo/live-store/shutdown-marker";
+          wal.path = "/var/lib/tempo/live-store/traces";
         };
       };
     };
