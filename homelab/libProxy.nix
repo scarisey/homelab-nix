@@ -6,7 +6,6 @@
         #check https://go-acme.github.io/lego/dns/
         dnsProvider = cfg.settings.acme.dnsProvider;
         dnsAuthoritativePropagationCheck = true;
-        dnsRecursivePropagationCheck = true;
         environmentFile = cfg.settings.acme.environmentFile;
         group = "acme";
       };
